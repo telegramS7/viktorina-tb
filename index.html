@@ -5,29 +5,51 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#071631">
   <title>Новогодняя викторина</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
   <div class="aurora aurora-one"></div>
   <div class="aurora aurora-two"></div>
   <div class="snow" id="snow" aria-hidden="true"></div>
+
   <div class="garland" aria-hidden="true">
-    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span>
   </div>
+
   <div class="corner-tree tree-left" aria-hidden="true">🎄</div>
   <div class="corner-tree tree-right" aria-hidden="true">🎄</div>
 
   <main class="app-shell">
+
     <section class="screen active" id="start-screen" aria-labelledby="start-title">
       <div class="brand-mark">✦ НОВОГОДНИЕ ИГРУШКИ ✦</div>
+
       <div class="hero-icon" aria-hidden="true">🎄</div>
+
       <p class="eyebrow">СВЕЧИ И ХЛОПУШКИ В НЁМ</p>
-      <h1 id="start-title">НОВОГОДНЯЯ<br><span>викторина</span></h1>
-      <p class="lead">Проверь свои знания и почувствуй магию Нового года!</p>
-      <button class="primary-button" id="start-button">Начать викторину <span>→</span></button>
+
+      <h1 id="start-title">
+        НОВОГОДНЯЯ<br>
+        <span>викторина</span>
+      </h1>
+
+      <p class="lead">
+        Проверь свои знания и почувствуй магию Нового года!
+      </p>
+
+      <button class="primary-button" id="start-button">
+        Начать викторину <span>→</span>
+      </button>
+
       <div class="rules-card" aria-label="Правила викторины">
         <div><strong>15</strong><span>вопросов</span></div>
         <i></i>
@@ -38,39 +60,88 @@
     </section>
 
     <section class="screen quiz-screen" id="quiz-screen" aria-labelledby="question-text" hidden>
+
       <header class="quiz-header">
-        <div class="quiz-logo">НОВОГОДНЯЯ <span>ВИКТОРИНА</span></div>
-        <div class="score-pill">Счёт <b id="score">0</b> <span>✦</span></div>
+        <div class="quiz-logo">
+          НОВОГОДНЯЯ <span>ВИКТОРИНА</span>
+        </div>
+
+        <div class="score-pill">
+          Счёт <b id="score">0</b> <span>✦</span>
+        </div>
       </header>
+
       <div class="quiz-meta">
-        <span class="question-counter">ВОПРОС <b id="question-number">1</b> <em>ИЗ 15</em></span>
+        <span class="question-counter">
+          ВОПРОС <b id="question-number">1</b>
+          <em>ИЗ 15</em>
+        </span>
+
         <span class="author" id="author">Вопрос от: Лиана</span>
       </div>
-      <div class="progress-track"><div class="progress-value" id="progress-value"></div></div>
+
+      <div class="progress-track">
+        <div class="progress-value" id="progress-value"></div>
+      </div>
+
       <div class="question-card">
         <div class="question-sparkle">✦</div>
         <h2 id="question-text"></h2>
       </div>
+
       <div class="answers" id="answers"></div>
+
       <div class="answer-result" id="answer-result" aria-live="polite"></div>
-      <button class="next-button" id="next-button" hidden>Следующий вопрос <span>→</span></button>
+
+      <button class="next-button" id="next-button" hidden>
+        Следующий вопрос <span>→</span>
+      </button>
     </section>
 
     <section class="screen final-screen" id="final-screen" aria-labelledby="final-title" hidden>
+
       <div class="confetti" id="confetti" aria-hidden="true"></div>
+
       <div class="final-icon">🏆</div>
+
       <p class="eyebrow">Вот это финал!</p>
-      <h1 id="final-title">Викторина<br><span>завершена!</span></h1>
+
+      <h1 id="final-title">
+        Викторина<br>
+        <span>завершена!</span>
+      </h1>
+
       <p class="final-message" id="final-message"></p>
-      <div class="final-score"><strong id="final-score">0</strong><span>/ 15 баллов</span></div>
-      <div class="stats">
-        <div><b class="correct-color" id="correct-count">0</b><span>правильных</span></div>
-        <div><b class="wrong-color" id="wrong-count">0</b><span>неправильных</span></div>
-        <div><b class="gold-color" id="percent">0%</b><span>результат</span></div>
+
+      <div class="final-score">
+        <strong id="final-score">0</strong>
+        <span>/ 15 баллов</span>
       </div>
-      <button class="primary-button" id="restart-button">Пройти заново <span>↻</span></button>
+
+      <div class="stats">
+        <div>
+          <b class="correct-color" id="correct-count">0</b>
+          <span>правильных</span>
+        </div>
+
+        <div>
+          <b class="wrong-color" id="wrong-count">0</b>
+          <span>неправильных</span>
+        </div>
+
+        <div>
+          <b class="gold-color" id="percent">0%</b>
+          <span>результат</span>
+        </div>
+        </div>
+
+      <button class="primary-button" id="restart-button">
+        Пройти заново <span>↻</span>
+      </button>
     </section>
+
   </main>
-  <script src="https://biscdn.ru/js/script.js"></script>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
