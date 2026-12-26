@@ -96,5 +96,4 @@ function createConfetti() {
 $('start-button').addEventListener('click', () => { current = 0; score = 0; renderQuestion(); showScreen('quiz'); });
 $('next-button').addEventListener('click', () => { current += 1; current < questions.length ? renderQuestion() : finishQuiz(); });
 $('restart-button').addEventListener('click', () => { current = 0; score = 0; showScreen('start'); });
-$('fullscreen-button').addEventListener('click', () => { if (!document.fullscreenElement) document.documentElement.requestFullscreen?.(); else document.exitFullscreen?.(); });
 createSnow();
